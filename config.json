@@ -1,0 +1,16 @@
+{
+  "inbounds": [{
+    "port": 8080,
+    "protocol": "vless",
+    "settings": {
+      "clients": [{"id": "0b9dd7b5-d7b9-49b3-9d65-d01ded4c6f0d"}],
+      "decryption": "none"
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {"path": "/vless"}
+    }
+  }],
+  "outbounds": [{"protocol": "freedom"}]
+}
